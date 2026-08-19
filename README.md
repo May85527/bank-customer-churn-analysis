@@ -4,6 +4,9 @@ Power BI + SQL analysis of bank customers churn factors
 # Business Question:
 What factors influence customer churn at a retail bank, and which customer segments are at the most risk of leaving?
 
+# Dataset:
+[Banking Customer Churn Prediction Dataset] (https://www.kaggle.com/datasets/saurabhbadole/bank-customer-churn-prediction-dataset)
+
 # Tools used:
 Power BI, SQL Server (SSMS), DAX
 
